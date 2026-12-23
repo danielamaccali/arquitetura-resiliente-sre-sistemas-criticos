@@ -9,6 +9,7 @@ Investigar como padrões de arquitetura resiliente e práticas de SRE (incluindo
 ## Link do notebook compartilhado
 
 - **Gemini Notebook:** https://notebook.google.com/notebook/a7430300-92eb-4f34-a301-2e475880f92d
+- **Nota de acesso:** Mesmo com o compartilhamento configurado para *"Qualquer pessoa com o link"*, o Gemini Notebook pode exigir autenticação numa conta Google em navegação anônima. Todas as evidências principais (citações, mapa mental, apresentação e registo das consultas) estão versionadas em [`assets/`](assets/).
 
 ## Fontes selecionadas e por que confio nelas
 
