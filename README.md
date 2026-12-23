@@ -12,20 +12,24 @@ Investigar como padrões de arquitetura resiliente e práticas de SRE (incluindo
 
 ## Fontes selecionadas e por que confio nelas
 
-Critérios de curadoria: origem técnica primária ou educacional verificável, aderência a risco, SLOs, *toil*, *postmortems* e padrões de resiliência, sem dados pessoais ou materiais sob NDA, com remoção de duplicatas (incluindo a limpeza de link duplicado).
+Critérios de curadoria: origem técnica primária ou educacional verificável, aderência a risco, SLOs, *toil*, *postmortems*, observabilidade e padrões de resiliência, sem dados pessoais ou materiais sob NDA, com remoção de duplicatas (incluindo a limpeza de link duplicado).
 
 | Fonte | Tipo | Por que confio / papel no caderno |
 | :--- | :--- | :--- |
-| Google SRE — Embracing Risk | Artigo / Doc | Documentação oficial do Google SRE sobre tolerância a falhas e decisão de risco. |
-| Google SRE — Defining SLOs | Artigo / Doc | Base para SLIs, SLOs e *error budgets*. |
-| Google SRE — What is Toil in SRE | Artigo / Doc | Define trabalho operacional repetitivo e o limite de capacidade para automação. |
-| Google SRE — Blameless Postmortem | Artigo / Doc | Estabelece critérios objetivos e cultura sem culpa para aprendizado pós-incidente. |
-| Google SRE — Responsibilities and Management | Artigo / Doc | Enquadra limites organizacionais e governança operacional. |
-| Google SRE Book (índice / referência geral) | Artigo / Doc | Referência estrutural publicada pelo Google/O'Reilly. |
-| Meet Site Reliability Engineers at Google | Vídeo (YouTube) | Perspectiva prática de rotina e colaboração em produção. |
-| Site Reliability Engineering (SRE) Fundamentals | Vídeo (YouTube) | Introdução audiovisual aos fundamentos de SRE. |
-| What is Site Reliability Engineering (SRE)? | Vídeo (YouTube) | Síntese conceitual complementar para revisão. |
-| Fontes de resiliência citadas nas respostas (*retries*, *backoff*, idempotência e *Transactional Outbox*) | Referências técnicas | Sustentam as citações técnicas de consistência e prevenção de duplicidade nas respostas do caderno. |
+| [Google SRE - Site reliability engineering book Google index](https://sre.google/sre-book/table-of-contents/) | Artigo / Doc | Índice oficial do livro de SRE publicado pelo Google/O'Reilly. |
+| [Google SRE - Embracing risk and reliability engineering book](https://sre.google/sre-book/embracing-risk/) | Artigo / Doc | Documentação oficial do Google SRE sobre tolerância a falhas e decisão de risco. |
+| [Google SRE - Defining slo: service level objective meaning](https://sre.google/sre-book/service-level-objectives/) | Artigo / Doc | Base para SLIs, SLOs e *error budgets*. |
+| [Google SRE - What is Toil in SRE: Understanding Its Impact](https://sre.google/sre-book/eliminating-toil/) | Artigo / Doc | Define trabalho operacional repetitivo e o limite de capacidade para automação. |
+| [Google SRE: SRE Responsibilities and Management Frameworks](https://sre.google/sre-book/monitoring-distributed-systems/) | Artigo / Doc | Enquadra limites organizacionais, governança e monitoria. |
+| [Google SRE - Blameless Postmortem for System Resilience](https://sre.google/sre-book/postmortem-culture/) | Artigo / Doc | Estabelece critérios objetivos e cultura sem culpa para aprendizado pós-incidente. |
+| [Retry with backoff pattern - AWS Prescriptive Guidance](https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/retry-backoff.html) | Artigo / Doc | Guia de arquitetura para retentativas com *backoff*. |
+| [Idempotency and retries - AWS Durable Execution SDK Developer Guide](https://docs.aws.amazon.com/durable-execution/patterns/best-practices/idempotency/) | Artigo / Doc | Referência técnica para *tokens* de idempotência e execução durável. |
+| [references-details-empty (AWS Builders Library — Idempotent APIs)](https://aws.amazon.com/pt/builders-library/making-retries-safe-with-idempotent-APIs/) | Artigo / Doc | Detalha prevenção de efeitos colaterais duplicados em retentativas. |
+| [Pattern: Transactional outbox](https://microservices.io/patterns/data/transactional-outbox.html) | Artigo / Doc | Padrão para consistência entre banco local e publicação de eventos. |
+| [Log correlation \| OpenTelemetry](https://opentelemetry.io/docs/languages/dotnet/logs/correlation/) | Artigo / Doc | Base para correlação de logs e rastreabilidade em .NET/serviços. |
+| [What is Site Reliability Engineering (SRE)?](https://www.youtube.com/watch?v=ztIIcXNzMN4) | Vídeo (YouTube) | Síntese conceitual complementar para revisão. |
+| [Site Reliability Engineering (SRE) Fundamentals](https://www.youtube.com/watch?v=eopc_ijIfLg) | Vídeo (YouTube) | Introdução audiovisual aos fundamentos de SRE. |
+| [Meet Site Reliability Engineers at Google](https://www.youtube.com/watch?v=CIhjOctbpTs) | Vídeo (YouTube) | Perspectiva prática de rotina e colaboração em produção. |
 
 ## Diretriz de comportamento do notebook
 
@@ -41,7 +45,8 @@ Critérios de curadoria: origem técnica primária ou educacional verificável, 
   - **Conflitos e trade-offs:** disponibilidade vs. consistência (retentativas *at-least-once* vs. duplicidade) e velocidade/inovação vs. estabilidade/conformidade (arbitrada por *error budget*).
   - **Fatos vs. inferências:** separou regras explícitas das fontes do encadeamento cronológico em 4 fases e dos detalhes de *distributed tracing* entre microsserviços heterogêneos.
   - **Lacunas identificadas:** trilhas de auditoria imutáveis, retenção regulatória (ex.: LGPD/SOX), rastreabilidade de acessos administrativos, segregação de funções (SoD) e pontos de DevSecOps (assinatura de artefatos, verificação de dependências e rotação de segredos).
-- **Fontes citadas no caderno:** referências numeradas `[1]`–`[27]` vinculadas às fontes de SRE, resiliência e idempotência carregadas no notebook.
+- **Fontes principais:** `Google SRE - Embracing risk and reliability engineering book`, `Google SRE - Defining slo: service level objective meaning`, `Google SRE - What is Toil in SRE: Understanding Its Impact`, `Google SRE - Blameless Postmortem for System Resilience`, `Google SRE: SRE Responsibilities and Management Frameworks`, `Retry with backoff pattern - AWS Prescriptive Guidance`, `Idempotency and retries - AWS Durable Execution SDK Developer Guide`, `references-details-empty` (AWS Builders Library) e `Pattern: Transactional outbox`.
+- **Evidência:** `assets/captura-tela-pergunta-1.png`
 
 ### Pergunta 2 — Registro de incidente e aprovação de *rollback*
 
@@ -51,10 +56,13 @@ Critérios de curadoria: origem técnica primária ou educacional verificável, 
   - **Conflito e resolução:** aprovação síncrona manual (ex.: CAB) eleva MTTR, enquanto *rollback* informal quebra auditoria; a resposta propõe autorização delegada com captura passiva de evidências e formalização posterior.
   - **Fatos vs. inferências:** separou gatilhos e práticas das fontes da integração específica entre *bots* de chat e pipelines para relatórios em tempo real.
   - **Lacunas identificadas:** retenção em mídia imutável (WORM) para reguladores (SOX, ISO 27001, PCI-DSS), exigências formais de SoD em emergências e assinatura digital criptográfica.
-- **Fontes citadas no caderno:** referências numeradas `[1]`–`[10]` vinculadas às fontes de *postmortem*, operação *on-call* e automação de mudanças no notebook.
+- **Fontes principais:** `Google SRE - Blameless Postmortem for System Resilience`, `Google SRE - Defining slo: service level objective meaning`, `Google SRE - What is Toil in SRE: Understanding Its Impact`, `Google SRE: SRE Responsibilities and Management Frameworks` e `Meet Site Reliability Engineers at Google`.
+- **Evidência:** `assets/captura-tela-pergunta-2.png`
 
 ## Artefatos na pasta `assets/`
 
 - `Engenharia_da_Confiabilidade.pdf` — Apresentação de *onboarding* para um novo time de SRE exportada do Estúdio.
 - `NotebookLM_Mind_Map.png` — Mapa mental do ciclo de vida de um incidente em SRE.
-- `Perguntas_e_Respostas` — Registro de apoio das consultas no Drive (mantido sem edição adicional).
+- `Perguntas_e_Respostas.md` — Registo completo das perguntas e respostas exportado em Markdown.
+- `captura-tela-pergunta-1.png` — Captura do chat com as citações da Pergunta 1.
+- `captura-tela-pergunta-2.png` — Captura do chat com as citações da Pergunta 2[cite: 4].
