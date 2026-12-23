@@ -46,7 +46,9 @@ Critérios de curadoria: origem técnica primária ou educacional verificável, 
   - **Fatos vs. inferências:** separou regras explícitas das fontes do encadeamento cronológico em 4 fases e dos detalhes de *distributed tracing* entre microsserviços heterogêneos.
   - **Lacunas identificadas:** trilhas de auditoria imutáveis, retenção regulatória (ex.: LGPD/SOX), rastreabilidade de acessos administrativos, segregação de funções (SoD) e pontos de DevSecOps (assinatura de artefatos, verificação de dependências e rotação de segredos).
 - **Fontes principais:** `Google SRE - Embracing risk and reliability engineering book`, `Google SRE - Defining slo: service level objective meaning`, `Google SRE - What is Toil in SRE: Understanding Its Impact`, `Google SRE - Blameless Postmortem for System Resilience`, `Google SRE: SRE Responsibilities and Management Frameworks`, `Retry with backoff pattern - AWS Prescriptive Guidance`, `Idempotency and retries - AWS Durable Execution SDK Developer Guide`, `references-details-empty` (AWS Builders Library) e `Pattern: Transactional outbox`.
-- **Evidência:** `assets/captura-tela-pergunta-1.png`
+- **Evidência:**
+
+![Captura Pergunta 1](assets/captura-tela-pergunta-1.png)
 
 ### Pergunta 2 — Registro de incidente e aprovação de *rollback*
 
@@ -57,12 +59,14 @@ Critérios de curadoria: origem técnica primária ou educacional verificável, 
   - **Fatos vs. inferências:** separou gatilhos e práticas das fontes da integração específica entre *bots* de chat e pipelines para relatórios em tempo real.
   - **Lacunas identificadas:** retenção em mídia imutável (WORM) para reguladores (SOX, ISO 27001, PCI-DSS), exigências formais de SoD em emergências e assinatura digital criptográfica.
 - **Fontes principais:** `Google SRE - Blameless Postmortem for System Resilience`, `Google SRE - Defining slo: service level objective meaning`, `Google SRE - What is Toil in SRE: Understanding Its Impact`, `Google SRE: SRE Responsibilities and Management Frameworks` e `Meet Site Reliability Engineers at Google`.
-- **Evidência:** `assets/captura-tela-pergunta-2.png`
+- **Evidência:**
+
+![Captura Pergunta 2](assets/captura-tela-pergunta-2.png)
 
 ## Artefatos na pasta `assets/`
 
-- `Engenharia_da_Confiabilidade.pdf` — Apresentação de *onboarding* para um novo time de SRE exportada do Estúdio.
-- `NotebookLM_Mind_Map.png` — Mapa mental do ciclo de vida de um incidente em SRE.
-- `Perguntas_e_Respostas.md` — Registo completo das perguntas e respostas exportado em Markdown.
-- `captura-tela-pergunta-1.png` — Captura do chat com as citações da Pergunta 1.
-- `captura-tela-pergunta-2.png` — Captura do chat com as citações da Pergunta 2[cite: 4].
+- [`Engenharia_da_Confiabilidade.pdf`](assets/Engenharia_da_Confiabilidade.pdf) — Apresentação de *onboarding* para um novo time de SRE exportada do Estúdio.
+- [`Perguntas_e_Respostas.md`](assets/Perguntas_e_Respostas.md) — Registro completo das perguntas e respostas exportado em Markdown.
+- [`NotebookLM_Mind_Map.png`](assets/NotebookLM_Mind_Map.png) — Mapa mental do ciclo de vida de um incidente em SRE:
+
+![Mapa Mental SRE](assets/NotebookLM_Mind_Map.png)
